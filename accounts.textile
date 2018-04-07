@@ -6,17 +6,51 @@ h3. Structure
 
 |Field|Type|Can be null|Default|
 |"id":accounts#id|int(8)|NO||
-|"username"|varchar(32)|NO||
-|"sha_pass"|varchar(64)|NO|F3341DBCDDA605B1601524B0D01655750CC60E0D|
-|"gm_level"|int(4)|NO|0|
-|"email"|varchar(64)|YES|NULL|
-|"joindate"|date(0)|YES|NULL|
-|"lastip"|varchar(32)|YES|NULL|
-|"lastlogin"|date(0)|YES|NULL|
-|"status"|int(4)|NO|0|
+|"username":accounts#username|varchar(32)|NO||
+|"sha_pass":accounts#sha_pass|varchar(64)|NO|F3341DBCDDA605B1601524B0D01655750CC60E0D|
+|"gm_level":accounts#gm_level|int(4)|NO|0|
+|"email":accounts#email|varchar(64)|YES|NULL|
+|"joindate":accounts#joindate|date(0)|YES|NULL|
+|"lastip":accounts#lastip|varchar(32)|YES|NULL|
+|"lastlogin":accounts#lastlogin|date(0)|YES|NULL|
+|"status":accounts#status|int(4)|NO|0|
 
 h3. Description of fields
 
 h4. id
 
 Unique account id. This account id is used in the characters table to link characters to accounts.
+
+h4. username
+
+Contains the username which is used to login to the webpage. This is not the characters nickname but they can be the same.
+
+h4. sha_pass
+
+Hashed password of the account. This is also used to login in ingame.
+
+h4. gm_level
+
+If the account has elaborated rights, this is represented by the gm level. The higher the level is, the more commands can be issued by the user.
+
+h4. email
+
+E-Mail which is associated with the account and can be used to restore the password or send newsletter.
+
+h4. joindate
+
+Date the account was created.
+
+h4. lastip
+
+Last ip the account was logged in from.
+
+h4. lastlogin
+
+Last time the user logged in.
+
+h4. status
+
+This is the status of the account. Following values are currently used:
+|Value|Description|
+|0|Status is active|
