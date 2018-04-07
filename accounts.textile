@@ -52,5 +52,6 @@ Last time the user logged in.
 h4. status
 
 This is the status of the account. Following values are currently used:
+
 |Value|Description|
 |0|Status is active|
