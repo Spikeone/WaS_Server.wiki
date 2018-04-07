@@ -14,3 +14,9 @@ h3. Structure
 |"lastip"|varchar(32)|YES|NULL|
 |"lastlogin"|date(0)|YES|NULL|
 |"status"|int(4)|NO|0|
+
+|Field|Type|Attributes|Can be null|Default|Comments|
+|"criteria_id":Achievement_criteria_requirement#criteria_id|mediumint(8)|signed|NO|None||
+|"type":Achievement_criteria_requirement#type|tintint(3)|unsigned|NO|0||
+|"value1":Achievement_criteria_requirement#otherfields|mediumint(8)|unsigned|NO|0||
+|"value2":Achievement_criteria_requirement#otherfields|mediumint(8)|unsigned|NO|0||
