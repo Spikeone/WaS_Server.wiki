@@ -1,0 +1,2 @@
+|"Main Page":https://github.com/Spikeone/WaS_Server/wiki|
+|"Database Structure":https://github.com/Spikeone/WaS_Server/wiki/Database-Structure|
