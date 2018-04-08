@@ -1,2 +1,9 @@
 h3. This is the list of tables in the regular ‘was’ database
 
+Currently the following tables are used:
+
+|Table|Content|
+|"accounts":https://github.com/Spikeone/WaS_Server/wiki/accounts|Table which contains all game accounts.|
+|"characters":https://github.com/Spikeone/WaS_Server/wiki/characters|Table which contains all game characters.|
+|"gameobject"||
+|"gameobject_template"||
