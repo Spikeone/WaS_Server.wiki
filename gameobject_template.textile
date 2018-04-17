@@ -31,8 +31,8 @@ h4. type
 
 Gameobject type. Dependant on the type the data fields have different meanings.
 
-|Value|Description|
-|||
+|type|name|fields|
+|0|generic object|no field used<br>|
 
 h4. displayID
 
