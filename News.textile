@@ -3,7 +3,7 @@ Deciding what equipment slots are used is quite important as a lot relys on that
 To make a decision I defined some basic requirements which ware fairly simple: Slots only for visible items (so if there is a helmet slot, that helmet should be visible). And only one slot for one type of item (you can not equip different gloves for each hand). This also solves some questions like auto uneqip offhand if a two handed weapon is equiped, should some classes uses some weapons (melee wizard with a spell offhand?). So the result is the following:
 
 |Slot|Description|Variations|
-|Weapon|This is the slot where weapons go. There are two handed weapons and single handed weapons. Single handed weapons come in pairs like dagger & sword|Shield & Axe, Shield & Sword, Shield & Hammer, Dagger & Dagger, Dagger & Sword, Sword & Sword, Spear, Bow, Handgun, Axe, Hammer, Sword, Staff, Wand & Tome|
+|Weapon|This is the slot where weapons go. There are two handed weapons and single handed weapons. Single handed weapons come in pairs like dagger & sword|Shield & Sword, Sword & Sword, Spear, Bow, Handgun, Sword, Staff, Wand & Tome|
 |Helmet|This is the head armor slot.|Helmet|
 |Gloves|This is the hand armor slot.|Gloves|
 |Body|This is the body armor slot.|Body|
