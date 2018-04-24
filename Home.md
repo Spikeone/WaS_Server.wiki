@@ -1,1 +1,1 @@
-Welcome to the WaS_Server wiki!
+Welcome to the Wands and Swords Wiki. Here you will find news, screenshots, documentation and other stuff.
