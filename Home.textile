@@ -1,0 +1,4 @@
+Welcome to the Wands and Swords Wiki. Here you will find news, screenshots, documentation and other stuff.
+
+|"Main Page":https://github.com/Spikeone/WaS_Server/wiki|
+|"Database Structure":https://github.com/Spikeone/WaS_Server/wiki/Database-Structure|
