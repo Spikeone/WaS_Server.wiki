@@ -1,0 +1,1 @@
+[24.04.2018 - Equipment-slots](https://github.com/Spikeone/WaS_Server/wiki/24.04.2018---Equipment-slots)
