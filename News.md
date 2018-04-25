@@ -1,2 +1,2 @@
-[25.04.2018 - Default-Items](https://github.com/Spikeone/WaS_Server/wiki/25.04.2018---Default-Items)
+[25.04.2018 - Default-Items](https://github.com/Spikeone/WaS_Server/wiki/25.04.2018---Default-Items)   
 [22.04.2018 - Equipment-slots](https://github.com/Spikeone/WaS_Server/wiki/24.04.2018---Equipment-slots)
