@@ -13,7 +13,7 @@ h1. Initial Version
 |Basic NPCs|-|
 |Move server to unity|-|
 
-h1. Initial Version   
+h1. Second Version   
 
 |Description|State|
 |Basic inventory system|-|
