@@ -1,0 +1,22 @@
+It's always important to make a plan for stuff so you don't forget things. So I will just write down what I intend to add to the game.
+
+h1. Initial Version   
+
+|Description|State|
+|Basic login level|done|
+|At least 3 different zones|in Progress|
+|Basic Gameobjects including: Generic Gameobject, Text Gameobject|in Progress|
+|Basic teleporters|-|
+|Basic instances|-|
+|Basic quests including: Killquest, Explorequest, Talktoquest|-|
+|Basic NPC interaction|-|
+|Basic NPCs|-|
+|Move server to unity|-|
+
+h1. Initial Version   
+
+|Description|State|
+|Basic inventory system|-|
+|Basic combat system|-|
+|Basic loot system|-|
+|Chest gameobject|-|
