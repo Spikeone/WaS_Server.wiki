@@ -9,3 +9,4 @@ Currently the following tables are used:
 |"gameobject_template":https://github.com/Spikeone/WaS_Server/wiki/gameobject_template|Table which contains all templates for gameobjects|
 |"item"||
 |"item_template"||
+|"PointsOfInterest"||
