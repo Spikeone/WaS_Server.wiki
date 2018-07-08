@@ -1,4 +1,4 @@
-[08.07.2018 - Teleporter Objects added](https://github.com/Spikeone/WaS_Server/wiki/08.07.2018---Teleporter-Objects-added)
+[08.07.2018 - Teleporter Objects added](https://github.com/Spikeone/WaS_Server/wiki/08.07.2018---Teleporter-Objects-added)   
 [07.07.2018 - Whats a Point of Interest?](https://github.com/Spikeone/WaS_Server/wiki/07.07.2018---Whats-a-Point-of-Interest%3F)   
 [12.05.2018 - Of Robes, and charms, and potions](https://github.com/Spikeone/WaS_Server/wiki/12.05.2018---Of-Robes,-and-charms,-and-potions)   
 [05.05.2018 - When display IDs are server sided](https://github.com/Spikeone/WaS_Server/wiki/05.05.2018---When-display-IDs-are-server-sided)    
