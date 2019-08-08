@@ -20,7 +20,7 @@ Feel free to ask anything: fvv1@gmx.de
 And what am I searching for:
 
 |Title|Description|Currently done by|
-|Web developer|You are the one who designs a webpage? You want people to see fancy things done with dirty hacks? Then you are the one I am searching. You will set up a webpage that is able to communicate with the database so players can create accounts, change passwords, change names and such things.|Plasmapink|
+|Web developer|You are the one who designs a webpage? You want people to see fancy things done with dirty hacks? Then you are the one I am searching. You will set up a webpage that is able to communicate with the database so players can create accounts, change passwords, change names and such things.|-|
 |Database designer|"A SQL query walks up to two tables in a restaurant and asks: 'Mind if I join you?'" - When you are laughing you are probably the one for the database. Someone needs to ensure crazy developers doing things right when it comes to databases. Also you create stored procedures for input and output.|-|
 |Model designer|You have seen my gimpy models and can not understand how someone could be proud of that result? You will create our models then. Everything you create will be seen in game. Maybe you are a god - at least a demi-god|-|
 |Texture designer|An empty model comes up to you and you just start bodypainting? Then you could help our model designer. Brilliant models still need brilliant textures and you are the one who can do it!|-|
